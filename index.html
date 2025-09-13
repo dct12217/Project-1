@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Clean - The Ultimate Paw Cleaner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .bg-custom-gradient {
+            background-image: linear-gradient(to bottom, #d4e3f3, #f0f4f8);
+        }
+        .bg-button-gradient {
+            background-image: linear-gradient(to right, #4a90e2, #5a9eef, #6ab2fc);
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        /* New Gradient Text Style */
+        .text-gradient {
+            background-image: linear-gradient(to right, #4a90e2, #5a9eef);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-lg rounded-b-3xl py-4 sticky top-0 z-50">
+        <nav class="container mx-auto px-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-sky-600">Pawsome Clean</a>
+            <div class="space-x-4 hidden md:flex">
+                <a href="#features" class="text-slate-600 hover:text-sky-600 transition duration-300">Features</a>
+                <a href="#how-it-works" class="text-slate-600 hover:text-sky-600 transition duration-300">How It Works</a>
+                <a href="#testimonials" class="text-slate-600 hover:text-sky-600 transition duration-300">Testimonials</a>
+            </div>
+            <a href="#buy" class="bg-sky-500 text-white font-semibold py-2 px-4 rounded-full shadow-lg hover:bg-sky-600 transition duration-300 transform hover:scale-105">Buy Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-custom-gradient py-20 px-4 text-center rounded-3xl mx-4 my-8">
+        <div class="container mx-auto">
+            <h1 class="text-5xl md:text-6xl font-extrabold text-transparent text-gradient leading-tight mb-4 text-shadow transform hover:scale-105 transition duration-300">
+                Pawsome Clean
+            </h1>
+            <p class="text-xl md:text-2xl text-sky-700 max-w-2xl mx-auto mb-8">
+                Say goodbye to muddy floors for good. Discover the perfect paw cleaner for your furry friend, no matter their size.
+            </p>
+            <a href="#buy" class="bg-button-gradient text-white font-bold py-4 px-8 rounded-full shadow-xl hover:shadow-2xl transition duration-300 transform hover:scale-105">
+                Explore Our Collection
+            </a>
+            <div class="mt-12 flex justify-center">
+                <img src="https://placehold.co/400x400/808080/FFFFFF?text=Paw+Cleaners" alt="Pawsome Clean product family" class="rounded-3xl shadow-2xl max-w-xs md:max-w-md w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products & Features Section -->
+    <section id="features" class="py-16 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-sky-800 mb-12">Find the Perfect Fit</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                <!-- Small Paw Cleaner -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center transform hover:scale-105 transition duration-300">
+                    <img src="https://placehold.co/300x300/808080/FFFFFF?text=Small" alt="Small Paw Cleaner" class="mx-auto rounded-xl mb-6">
+                    <h3 class="text-2xl font-bold text-sky-700 mb-2">Small Paw Cleaner</h3>
+                    <p class="text-slate-600 mb-4">Ideal for tiny paws! Perfect for breeds like Chihuahuas, Pomeranians, and Terriers.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 flex-shrink-0 flex items-center justify-center rounded-full bg-sky-100 mr-4">
+                                <svg class="w-5 h-5 text-sky-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M5.463 3.568A5.992 5.992 0 0110 2a6 6 0 014.537 1.568L18 8.08V19a1 1 0 01-1 1h-2a1 1 0 01-1-1v-2a1 1 0 00-1-1H7a1 1 0 00-1 1v2a1 1 0 01-1 1H3a1 1 0 01-1-1v-4a1 1 0 00-1-1V8.08L5.463 3.568zM10 8a3 3 0 100 6 3 3 0 000-6z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Miniature Size</h4>
+                                <p class="text-sm text-slate-600">The perfect fit for your smallest furry friend's paws.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 flex-shrink-0 flex items-center justify-center rounded-full bg-sky-100 mr-4">
+                                <svg class="w-5 h-5 text-sky-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path><path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Extra Gentle</h4>
+                                <p class="text-sm text-slate-600">Ultra-soft bristles for a gentle, yet effective, clean.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medium Paw Cleaner -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center transform hover:scale-105 transition duration-300">
+                    <img src="https://placehold.co/300x300/808080/FFFFFF?text=Medium" alt="Medium Paw Cleaner" class="mx-auto rounded-xl mb-6">
+                    <h3 class="text-2xl font-bold text-sky-700 mb-2">Medium Paw Cleaner</h3>
+                    <p class="text-slate-600 mb-4">The all-rounder. Perfect for medium-sized breeds like Beagles, Corgis, and Spaniels.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 flex-shrink-0 flex items-center justify-center rounded-full bg-sky-100 mr-4">
+                                <svg class="w-5 h-5 text-sky-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M5.463 3.568A5.992 5.992 0 0110 2a6 6 0 014.537 1.568L18 8.08V19a1 1 0 01-1 1h-2a1 1 0 01-1-1v-2a1 1 0 00-1-1H7a1 1 0 00-1 1v2a1 1 0 01-1 1H3a1 1 0 01-1-1v-4a1 1 0 00-1-1V8.08L5.463 3.568zM10 8a3 3 0 100 6 3 3 0 000-6z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Durable Design</h4>
+                                <p class="text-sm text-slate-600">Built to handle everyday walks and adventures.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 flex-shrink-0 flex items-center justify-center rounded-full bg-sky-100 mr-4">
+                                <svg class="w-5 h-5 text-sky-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path><path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Effective Cleaning</h4>
+                                <p class="text-sm text-slate-600">The perfect balance of a thorough clean and a comfortable fit.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Large Paw Cleaner -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center transform hover:scale-105 transition duration-300">
+                    <img src="https://placehold.co/300x300/808080/FFFFFF?text=Large" alt="Large Paw Cleaner" class="mx-auto rounded-xl mb-6">
+                    <h3 class="text-2xl font-bold text-sky-700 mb-2">Large Paw Cleaner</h3>
+                    <p class="text-slate-600 mb-4">Built for bigger breeds! The best choice for Labradors, Retrievers, and German Shepherds.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 flex-shrink-0 flex items-center justify-center rounded-full bg-sky-100 mr-4">
+                                <svg class="w-5 h-5 text-sky-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M5.463 3.568A5.992 5.992 0 0110 2a6 6 0 014.537 1.568L18 8.08V19a1 1 0 01-1 1h-2a1 1 0 01-1-1v-2a1 1 0 00-1-1H7a1 1 0 00-1 1v2a1 1 0 01-1 1H3a1 1 0 01-1-1v-4a1 1 0 00-1-1V8.08L5.463 3.568zM10 8a3 3 0 100 6 3 3 0 000-6z" clip-rule="evenodd" fill-rule="evenodd"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Wider Opening</h4>
+                                <p class="text-sm text-slate-600">A bigger size to easily accommodate larger paws and stubborn mud.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-8 h-8 flex-shrink-0 flex items-center justify-center rounded-full bg-sky-100 mr-4">
+                                <svg class="w-5 h-5 text-sky-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 5a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2h-2.19l-.76.76a1 1 0 01-1.41 0l-.76-.76H4a2 2 0 01-2-2V5zm6.5 2a.5.5 0 00-.5.5v5a.5.5 0 001 0V7.5a.5.5 0 00-.5-.5zM11 7.5a.5.5 0 00-1 0v5a.5.5 0 001 0V7.5zM14.5 7.5a.5.5 0 00-1 0v5a.5.5 0 001 0V7.5z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Maximum Mud Removal</h4>
+                                <p class="text-sm text-slate-600">Engineered for a deeper, more thorough clean on bigger paws.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="bg-slate-200 py-16 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-sky-800 mb-12">Simple Steps for Clean Paws</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                <div class="flex flex-col items-center">
+                    <div class="w-24 h-24 bg-white rounded-full flex items-center justify-center shadow-lg mb-4 transform hover:scale-110 transition duration-300">
+                        <span class="text-4xl font-bold text-sky-600">1</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Add Water</h3>
+                    <p class="text-slate-600">Fill the cleaner with a little water and a drop of pet-safe soap if desired.</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-24 h-24 bg-white rounded-full flex items-center justify-center shadow-lg mb-4 transform hover:scale-110 transition duration-300">
+                        <span class="text-4xl font-bold text-sky-600">2</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Insert Paw</h3>
+                    <p class="text-slate-600">Gently place your dog's muddy paw into the cleaner and twist back and forth.</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-24 h-24 bg-white rounded-full flex items-center justify-center shadow-lg mb-4 transform hover:scale-110 transition duration-300">
+                        <span class="text-4xl font-bold text-sky-600">3</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Dry & Go</h3>
+                    <p class="text-slate-600">Remove the paw, dry with a towel, and enjoy a cleaner home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-sky-800 mb-12">Happy Paws, Happy Owners</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-2xl shadow-lg transform hover:shadow-xl transition duration-300">
+                    <p class="text-slate-600 mb-4 italic">"This paw cleaner has been a total game-changer! My floors are so much cleaner now. It's incredibly easy to use and my dog doesn't mind it at all."</p>
+                    <div class="flex items-center">
+                        <img src="https://placehold.co/50x50/808080/FFFFFF?text=A" alt="Customer Avatar" class="rounded-full mr-4">
+                        <div>
+                            <p class="font-bold text-slate-800">Jane D.</p>
+                            <p class="text-sm text-slate-500">London, UK</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-lg transform hover:shadow-xl transition duration-300">
+                    <p class="text-slate-600 mb-4 italic">"I was a bit skeptical, but this little gadget works a treat. It's quick, efficient, and makes cleaning my pup's paws after a muddy walk a doddle."</p>
+                    <div class="flex items-center">
+                        <img src="https://placehold.co/50x50/808080/FFFFFF?text=B" alt="Customer Avatar" class="rounded-full mr-4">
+                        <div>
+                            <p class="font-bold text-slate-800">Mark S.</p>
+                            <p class="text-sm text-slate-500">Manchester, UK</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-lg transform hover:shadow-xl transition duration-300">
+                    <p class="text-slate-600 mb-4 italic">"As a professional dog walker, this is a must-have. It's so portable and does an amazing job. I've recommended it to all my clients."</p>
+                    <div class="flex items-center">
+                        <img src="https://placehold.co/50x50/808080/FFFFFF?text=C" alt="Customer Avatar" class="rounded-full mr-4">
+                        <div>
+                            <p class="font-bold text-slate-800">Sarah L.</p>
+                            <p class="text-sm text-slate-500">Edinburgh, UK</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="buy" class="py-16 px-4 bg-sky-700 text-white text-center rounded-3xl mx-4 my-8">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to End Muddy Paw Prints for Good?</h2>
+            <p class="text-xl mb-8">Click the button below to get your paw cleaner and start enjoying a cleaner home.</p>
+            <a href="#" class="bg-white text-sky-700 font-bold py-4 px-8 rounded-full shadow-lg hover:bg-slate-100 transition duration-300 transform hover:scale-105">
+                Buy Your Paw Cleaner Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-8 px-4 text-center rounded-t-3xl shadow-lg mt-8">
+        <div class="container mx-auto">
+            <p class="text-slate-600">&copy; 2025 Pawsome Clean. All rights reserved.</p>
+            <div class="mt-4 space-x-4">
+                <a href="#" class="text-slate-500 hover:text-sky-600">Privacy Policy</a>
+                <a href="#" class="text-slate-500 hover:text-sky-600">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
